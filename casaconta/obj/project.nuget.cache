@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "l5sKeEVKJllCMUIx3GzOtQDL0+DkuW+UvRFEb2KGzTIxRzlFNxC5764s84MHw+UWqY1bbGhOwgYklF5ieVAIww==",
+  "dgSpecHash": "uj92EEpiM6qLDtX74j4Xc1eQvdDcK7s58Lk/21IiSpagtiuU3BvlKBdY63IPLAmA6FGhKtU3/pfKdTrwRX8GNQ==",
   "success": true,
-  "projectFilePath": "C:\\Users\\manha.cetafaju.LABFIES\\Desktop\\saep.biel\\casaconta\\casaconta\\casaconta.csproj",
+  "projectFilePath": "C:\\Users\\manha.cetafaju.LABFIES\\Desktop\\portifolio-base\\casaconta\\casaconta\\casaconta.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\manha.cetafaju.LABFIES\\.nuget\\packages\\azure.core\\1.35.0\\azure.core.1.35.0.nupkg.sha512",
     "C:\\Users\\manha.cetafaju.LABFIES\\.nuget\\packages\\azure.identity\\1.10.3\\azure.identity.1.10.3.nupkg.sha512",

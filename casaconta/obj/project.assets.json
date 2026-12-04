@@ -3009,11 +3009,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\manha.cetafaju.LABFIES\\Desktop\\saep.biel\\casaconta\\casaconta\\casaconta.csproj",
+      "projectUniqueName": "C:\\Users\\manha.cetafaju.LABFIES\\Desktop\\portifolio-base\\casaconta\\casaconta\\casaconta.csproj",
       "projectName": "casaconta",
-      "projectPath": "C:\\Users\\manha.cetafaju.LABFIES\\Desktop\\saep.biel\\casaconta\\casaconta\\casaconta.csproj",
+      "projectPath": "C:\\Users\\manha.cetafaju.LABFIES\\Desktop\\portifolio-base\\casaconta\\casaconta\\casaconta.csproj",
       "packagesPath": "C:\\Users\\manha.cetafaju.LABFIES\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\manha.cetafaju.LABFIES\\Desktop\\saep.biel\\casaconta\\casaconta\\obj\\",
+      "outputPath": "C:\\Users\\manha.cetafaju.LABFIES\\Desktop\\portifolio-base\\casaconta\\casaconta\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
